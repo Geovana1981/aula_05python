@@ -1,4 +1,4 @@
-# Aprovação/ Reprovação
+#1: Aprovação/ Reprovação
 
 # nome = input("Olá querido(a) aluno(a)! Por favor, informe o seu nome: ")
 # nota = float(input("Ótimo! Agora, informe sua nota: "))
@@ -13,14 +13,17 @@
 #     print(f"Que pena, {nome}. Infelizmente você está reprovado(a)!")
 
 #----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------#
-#Positivo, Negativo, ou Neutro
+#2: Positivo, Negativo, ou Neutro
 
-numero = int(input("Digite um número para verificação: "))
+# numero = int(input("Digite um número para verificação: "))
 
-match numero:
-    case numero if numero > 0:
-        print("O número é positivo")
-    case numero if numero < 0:
-        print("O número é negativo")
-    case numero if numero == 0:
-        print("O número é neutro")
+# match numero:
+#     case numero if numero > 0:
+#         print("O número é positivo")
+#     case numero if numero < 0:
+#         print("O número é negativo")
+#     case numero if numero == 0:
+#         print("O número é neutro")
+
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------#
+#3:
