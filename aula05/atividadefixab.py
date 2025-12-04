@@ -37,3 +37,31 @@
 #          print("Você pressionou a opção 3. Você será redirecionado(a) para visualizar um usuário existente.\nRedirecionando...")
 #      case 4:
 #          print("Você pressionou a opção 4. Você será redirecionado(a) para deletar um usuário existente.\nRedirecionando...")
+
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------#
+#4:
+
+# valor = float(input("Informe o valor total da sua compra: "))
+
+# pagamento = input("Digite a forma de pagamento desejada: ")
+
+# match pagamento:
+#     case "Débito":
+#         desconto = valor * 0.08
+#         total = valor - desconto
+#         print(f"Valor original: {valor}\nForma de pagamento: Débito\nValor final (Desconto de 8% aplicado): {total:.2f}")
+#     case "Crédito":
+#         acrescimo = valor * 0.07
+#         total = valor + acrescimo
+#         print(f"Valor original: {valor}\nForma de pagamento: Crédito\nValor final (Acréscimo de 7% aplicado): {total:.2f}")
+#     case "Pix":
+#         desconto = valor * 0.12
+#         total = valor - desconto
+#         print(f"Valor original: {valor}\nForma de pagamento: Pix\nValor final (Desconto de 12% aplicado): {total:.2f}")
+#     case _:
+#         print("Opção Inválida")
+#     case "Dinheiro":
+#         desconto = valor * 0.15
+#         total = valor - desconto
+#         print(f"Valor original: {valor}\nForma de pagamento: Dinheiro\nValor final (Desconto de 15% aplicado): {total:.2f}")
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------#
